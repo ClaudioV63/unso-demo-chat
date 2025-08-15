@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universidad UNSO - Sitio Principal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js"></script>
+</head>
+<body>
+    <!-- Imagen de fondo principal -->
+    <div class="contenedor-principal">
+        <img src="img/base-web.jpg" alt="Universidad UNSO" class="imagen-fondo">
+        
+        <!-- Contenido principal del sitio 
+        
+        <div class="contenido-sitio">
+            <h1 class="titulo-principal">Universidad UNSO</h1>
+            <p class="subtitulo-principal">Excelencia académica y formación integral</p>
+        </div>
+        -->
+    </div>
+
+    <!-- Botón flotante del chat -->
+    <button class="boton-chat" id="botonChat" aria-label="Abrir chat de asistencia">
+        <i class="fas fa-comment-dots"></i>
+    </button>
+
+    <!-- Ventana del chat -->
+    <div class="ventana-chat" id="ventanaChat">
+        <!-- Encabezado del chat -->
+        <div class="encabezado-chat">
+            <div class="info-chat">
+                <div class="titulo-con-icono">
+                    <span class="icono-asistente"><i class="fas fa-comments"></i></span>
+                    <div class="textos-encabezado">
+                        <h3 class="titulo-chat">Asistente Virtual UNSO</h3>
+                        <p class="subtitulo-chat">¿En qué puedo ayudarte hoy?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="botones-encabezado">
+                <button class="boton-reiniciar" id="botonReiniciar" aria-label="Reiniciar conversación" title="Reiniciar chat">
+                    <i class="fas fa-redo-alt"></i>
+                </button>
+                <button class="boton-cerrar" id="botonCerrar" aria-label="Cerrar chat" title="Cerrar chat">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Área de mensajes -->
+        <div class="area-mensajes" id="areaMensajes">
+            <div class="mensaje-bienvenida">
+                <div class="mensaje asistente">
+                    <div class="contenido-mensaje">
+                        <p>¡Hola! Soy el asistente virtual de la Universidad UNSO. Estoy aquí para ayudarte con información sobre:</p>
+                        <ul>
+                            <li>Carreras y programas académicos</li>
+                            <li>Proceso de inscripción</li>
+                            <li>Novedades y eventos</li>
+                            <li>Información general de la universidad</li>
+                        </ul>
+                        <p>¿En qué puedo asistirte?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botones de preguntas predefinidas -->
+        <div class="botones-rapidos">
+            <button class="boton-rapido" data-pregunta="novedades">
+                <i class="fas fa-bullhorn"></i> Novedades
+            </button>
+            <button class="boton-rapido" data-pregunta="carreras">
+                <i class="fas fa-graduation-cap"></i> Carreras y Cursos
+            </button>
+            <button class="boton-rapido" data-pregunta="inscripciones">
+                <i class="fas fa-edit"></i> Inscripciones
+            </button>
+        </div>
+
+        <!-- Área de entrada de texto -->
+        <div class="area-entrada">
+            <div class="contenedor-entrada">
+                <input type="text" class="campo-mensaje" id="campoMensaje" placeholder="Escribe tu mensaje aquí..." maxlength="500">
+                <button class="boton-enviar" id="botonEnviar" aria-label="Enviar mensaje">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay para cerrar el chat al hacer clic fuera -->
+    <div class="overlay-chat" id="overlayChat"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
